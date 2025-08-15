@@ -1,4 +1,16 @@
-node_modules
-
-.env
+# Wallet data
 .wallet.json
+pending-txs.json
+
+# Node modules
+node_modules/
+package-lock.json
+
+# Logs and temp
+*.log
+*.pid
+
+# Environment variables
+.env
+.env.*
+
